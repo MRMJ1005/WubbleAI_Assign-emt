@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+langgraph
+langchain
+langchain-groq
+langchain-community
+langchain-tavily
+arxiv
+langchain_core
